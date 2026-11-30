@@ -1,0 +1,7 @@
+Check,Count
+Missing cells,0
+Duplicate rows,0
+Cancelled invoices (start with C),0
+Quantity <= 0,0
+UnitPrice <= 0,0
+CustomerID = 'Unknown',1812

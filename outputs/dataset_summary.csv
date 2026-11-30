@@ -1,0 +1,11 @@
+Metric,Value
+Rows in cleaned data,4873
+Non-product rows excluded,27
+Product rows analysed,4846
+Invoices,158
+Distinct products,2017
+Countries,7
+First date,2010-12-01 10:39:00
+Last date,2011-12-09 09:07:00
+Total revenue (GBP),78218.43
+Avg items per invoice,30.67

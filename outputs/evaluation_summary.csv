@@ -1,0 +1,17 @@
+Metric,Mean,Std
+"Hit Rate@1 - rules, basket-level",0.0147,0.0077
+"Hit Rate@3 - rules, basket-level",0.0233,0.0111
+"Hit Rate@5 - rules, basket-level",0.0283,0.0107
+"Hit Rate@10 - rules, basket-level",0.0426,0.0133
+"Hit Rate@1 - rules, single-item (dashboard style)",0.0012,0.0012
+"Hit Rate@3 - rules, single-item (dashboard style)",0.0034,0.0032
+"Hit Rate@5 - rules, single-item (dashboard style)",0.0042,0.0031
+"Hit Rate@10 - rules, single-item (dashboard style)",0.0044,0.0033
+Hit Rate@1 - popularity baseline,0.0036,0.0025
+Hit Rate@3 - popularity baseline,0.0138,0.0049
+Hit Rate@5 - popularity baseline,0.0191,0.005
+Hit Rate@10 - popularity baseline,0.0308,0.0096
+"Coverage - rules, basket-level",0.9222,0.0152
+"Coverage - rules, single-item (dashboard style)",0.1457,0.0293
+Strong rules built on train (average),1046.2,482.3502
+Test cases per split (average),854.2,229.6357
