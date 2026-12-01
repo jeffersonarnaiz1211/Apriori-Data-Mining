@@ -1,9 +1,9 @@
 Metric,Mean,Std
-"Hit Rate@1 - rules, basket-level",0.0147,0.0077
+"Hit Rate@1 - rules, basket-level",0.0139,0.0069
 "Hit Rate@3 - rules, basket-level",0.0233,0.0111
-"Hit Rate@5 - rules, basket-level",0.0283,0.0107
-"Hit Rate@10 - rules, basket-level",0.0426,0.0133
-"Hit Rate@1 - rules, single-item (dashboard style)",0.0012,0.0012
+"Hit Rate@5 - rules, basket-level",0.0284,0.0105
+"Hit Rate@10 - rules, basket-level",0.0422,0.0131
+"Hit Rate@1 - rules, single-item (dashboard style)",0.0017,0.0016
 "Hit Rate@3 - rules, single-item (dashboard style)",0.0034,0.0032
 "Hit Rate@5 - rules, single-item (dashboard style)",0.0042,0.0031
 "Hit Rate@10 - rules, single-item (dashboard style)",0.0044,0.0033

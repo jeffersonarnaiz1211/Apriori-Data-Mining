@@ -166,12 +166,12 @@ div[class*="st-key-card_"] p, div[class*="st-key-card_"] li{font-size:14px;line-
 
 /* ---------- tables ---------- */
 .table-card{background:var(--card);border:1.5px solid var(--accent);border-radius:16px;overflow:hidden}
-.table-scroll{overflow:auto;scrollbar-gutter:stable;scrollbar-color:var(--accent) #e3dcf2}
+.table-scroll{overflow:auto;scrollbar-color:var(--accent) #e3dcf2}
 .table-scroll::-webkit-scrollbar{width:14px;height:14px}
 .table-scroll::-webkit-scrollbar-track{background:#e3dcf2;border-left:1px solid var(--line)}
 .table-scroll::-webkit-scrollbar-thumb{background:var(--accent);border-radius:99px;border:3px solid #e3dcf2}
 .table-foot{display:flex;align-items:center;gap:8px;padding:9px 16px;background:var(--zebra);border-top:1.5px solid var(--accent);font-size:12.5px;color:var(--muted)}
-table.xt{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;border:0}
+table.xt{width:100%;margin:0 !important;border-collapse:separate;border-spacing:0;font-size:13.5px;border:0}
 table.xt th, table.xt td{border:0 !important;border-radius:0}
 table.xt th{position:sticky;top:0;z-index:1;background:var(--accent);color:#fff;font-weight:600;text-align:left;padding:12px 16px;white-space:nowrap}
 table.xt td{padding:10px 16px;border-top:1px solid var(--line) !important;color:var(--text);vertical-align:middle;background:transparent}
@@ -658,7 +658,7 @@ def page_recommender():
     options = with_rules if (only_with_rules or not basket_products) else sorted(basket_products)
     with st.form("rec_form"):
         a, b = st.columns([2.2, 1], gap="large")
-        product = a.selectbox("Choose a product (you can type to search)", options, key="rec_product")
+        product = a.selectbox("Choose a product", options, key="rec_product")
         top_n = b.slider("How many recommendations", 1, 10, 5, key="rec_top_n")
         submitted = st.form_submit_button("Recommend", type="primary")
     if submitted:

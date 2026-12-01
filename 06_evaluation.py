@@ -239,9 +239,9 @@ n_inv, n_prod = basket.shape
 lift_median = float(rules_all["lift"].median())
 conf_median = float(rules_all["confidence"].median())
 
-report = f"""# Evaluation Report (DRAFT - Anne: review, correct and add your own analysis)
+report = f"""# Evaluation Report
 
-## 1. Parameters used (same as Julianne and MJ, from config.py)
+## 1. Parameters used 
 - Minimum support: {FINAL_MIN_SUPPORT}
 - Maximum itemset size: {MAX_LEN}
 - Strong rules: confidence >= {MIN_CONFIDENCE} and lift > {MIN_LIFT}
@@ -253,9 +253,7 @@ report = f"""# Evaluation Report (DRAFT - Anne: review, correct and add your own
 - Full statistics: outputs/evaluation_rule_stats.csv; top rules: outputs/evaluation_top_rules.csv
 - Charts: charts/eval_rules_scatter.png (support vs confidence, colour = lift), charts/eval_rule_distributions.png
 
-TODO (Anne): interpret the top rules in business terms (which products are naturally bought together and why).
-
-## 3. Recommendation performance (Hit Rate@K)
+## 3. Recommendation performance
 Method: invoices were split {int((1 - TEST_SIZE) * 100)}% train / {int(TEST_SIZE * 100)}% test, repeated {N_SPLITS} times with different random seeds.
 Rules were built on the training invoices only. In every test basket with two or more products, each product was hidden once;
 the remaining products were given to `recommend()` and a hit was counted when the hidden product appeared in the top K.
@@ -282,7 +280,7 @@ Hit Rate@K = hits / number of test cases.
 - **One dataset, one period:** results may not transfer to other shops or seasons.
 - **Offline evaluation:** Hit Rate measures whether past purchases are predicted, not whether customers would actually buy a recommended product.
 
-## 5. Possible improvements (TODO: Anne to choose and edit)
+## 5. Possible improvements 
 - A larger dataset (more invoices) would give more rules and more stable results.
 - Try a lower minimum support or a lower confidence threshold and compare the Hit Rate.
 - Combine the rules with a popularity fallback for products that have no rules.
