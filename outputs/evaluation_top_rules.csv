@@ -1,11 +1,11 @@
 antecedents,consequents,support,confidence,lift
-Regency Sugar Bowl Green,Regency Milk Jug Pink + Regency Teapot Roses,0.04430379746835443,1.0,22.571428571428573
-Regency Milk Jug Pink + Regency Teapot Roses,Regency Sugar Bowl Green,0.04430379746835443,1.0,22.571428571428573
+Regency Milk Jug Pink,Regency Sugar Bowl Green + Regency Teapot Roses,0.04430379746835443,1.0,22.571428571428573
 Regency Sugar Bowl Green + Regency Teapot Roses,Regency Milk Jug Pink,0.04430379746835443,1.0,22.571428571428573
+Regency Milk Jug Pink + Regency Teapot Roses,Regency Sugar Bowl Green,0.04430379746835443,1.0,22.571428571428573
 Pottering Mug,Single Heart Zinc T-Light Holder,0.03164556962025317,0.7142857142857143,22.571428571428573
 Single Heart Zinc T-Light Holder,Pottering Mug,0.03164556962025317,1.0,22.571428571428573
-Wood Stamp Set Thank You,Wood Stamp Set Happy Birthday,0.03164556962025317,0.7142857142857143,22.571428571428573
 Wood Stamp Set Happy Birthday,Wood Stamp Set Thank You,0.03164556962025317,1.0,22.571428571428573
-Regency Milk Jug Pink,Regency Sugar Bowl Green,0.04430379746835443,1.0,22.571428571428573
+Wood Stamp Set Thank You,Wood Stamp Set Happy Birthday,0.03164556962025317,0.7142857142857143,22.571428571428573
 Regency Sugar Bowl Green,Regency Milk Jug Pink,0.04430379746835443,1.0,22.571428571428573
-Regency Milk Jug Pink,Regency Sugar Bowl Green + Regency Teapot Roses,0.04430379746835443,1.0,22.571428571428573
+Regency Milk Jug Pink,Regency Sugar Bowl Green,0.04430379746835443,1.0,22.571428571428573
+Regency Sugar Bowl Green,Regency Milk Jug Pink + Regency Teapot Roses,0.04430379746835443,1.0,22.571428571428573
